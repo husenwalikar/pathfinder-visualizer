@@ -2,6 +2,8 @@
 
 An interactive maze generator and pathfinding visualizer built with React and Vite.
 
+**Live Demo:** https://pathfinder-visualizer-husen.netlify.app
+
 ## Features
 
 - Randomized recursive backtracking maze generation
